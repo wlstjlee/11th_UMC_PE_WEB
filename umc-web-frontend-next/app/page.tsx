@@ -7,7 +7,7 @@ import { MAX_TMDB_PAGE, toPageNumber } from "@/utils/movies/page-number";
 export default function HomePage({ searchParams }: PageProps<"/">) {
   return (
     <main className="mx-auto box-border flex min-h-[1185px] w-[1440px] max-w-full flex-col items-start gap-5 px-20 py-6">
-      <h1 className="m-0 text-[28px] font-bold text-gray-900">지금 인기 있는 영화</h1>
+      <h1 className="m-0 text-[28px] font-bold text-gray-900">영화 목록</h1>
 
       <Suspense fallback={<p className="text-gray-500">불러오는 중........</p>}>
         <MovieListSection searchParams={searchParams} />
