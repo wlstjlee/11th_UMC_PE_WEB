@@ -1,6 +1,6 @@
 import { useMutation, useQueryClient } from "@tanstack/react-query";
-import { addFavorite } from "../api/favorites/add-favorite";
-import { removeFavorite } from "../api/favorites/remove-favorite";
+import { addFavorite } from "../services/favorites/add-favorite";
+import { removeFavorite } from "../services/favorites/remove-favorite";
 
 interface ToggleFavoriteVariables {
   movieId: number;

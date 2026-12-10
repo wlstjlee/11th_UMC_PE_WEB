@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import { getPopularMovies } from "@/api/movies/server/get-popular-movies";
+import { getPopularMovies } from "@/services/movies/server/get-popular-movies";
 import { MovieGrid } from "@/components/movies/movie-grid";
 import { MovieListPagination } from "@/components/movies/movie-list-pagination";
 import { MAX_TMDB_PAGE, toPageNumber } from "@/utils/movies/page-number";

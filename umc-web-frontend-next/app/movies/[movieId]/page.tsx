@@ -1,7 +1,7 @@
 import { Suspense } from "react";
 import type { ReactNode } from "react";
 import Link from "next/link";
-import { getMovieDetailOnServer } from "@/api/movies/server/get-movie-detail";
+import { getMovieDetailOnServer } from "@/services/movies/server/get-movie-detail";
 import { BookmarkButton } from "@/components/bookmark-button";
 import { FavoriteButton } from "@/components/movies/favorite-button";
 import { RatingPanel } from "@/components/movies/rating-panel";

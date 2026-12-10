@@ -6,7 +6,7 @@ import { Pagination } from "@/components/movies/pagination";
 import { BookmarkButton } from "@/components/bookmark-button";
 import { useMeQuery } from "@/hooks/use-me-query";
 import { useFavoritesQuery } from "@/hooks/use-favorites-query";
-import { getMovieDetail } from "@/api/movies/get-movie-detail";
+import { getMovieDetail } from "@/services/movies/get-movie-detail";
 import { getTmdbBackdropUrl } from "@/utils/movies/tmdb-image";
 
 export default function ProfilePage() {

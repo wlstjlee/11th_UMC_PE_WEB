@@ -1,6 +1,6 @@
 import { useMutation, useQueryClient } from "@tanstack/react-query";
-import { updateMe } from "../api/members/update-me";
-import type { MemberInfo } from "../api/members/me";
+import { updateMe } from "../services/members/update-me";
+import type { MemberInfo } from "../services/members/me";
 
 export function useUpdateMeMutation() {
   const queryClient = useQueryClient();

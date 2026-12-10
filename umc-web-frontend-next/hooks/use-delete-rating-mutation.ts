@@ -1,6 +1,6 @@
 import { useMutation, useQueryClient } from "@tanstack/react-query";
-import { deleteRating } from "../api/ratings/delete-rating";
-import type { Rating } from "../api/ratings/models";
+import { deleteRating } from "../services/ratings/delete-rating";
+import type { Rating } from "../services/ratings/models";
 
 export function useDeleteRatingMutation() {
   const queryClient = useQueryClient();

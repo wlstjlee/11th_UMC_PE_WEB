@@ -1,7 +1,7 @@
 import { useMutation, useQueryClient } from "@tanstack/react-query";
-import { addRating } from "../api/ratings/add-rating";
-import { updateRating } from "../api/ratings/update-rating";
-import type { Rating } from "../api/ratings/models";
+import { addRating } from "../services/ratings/add-rating";
+import { updateRating } from "../services/ratings/update-rating";
+import type { Rating } from "../services/ratings/models";
 
 interface SaveRatingVariables {
   ratingId: number | null;

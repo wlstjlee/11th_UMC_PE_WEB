@@ -1,5 +1,5 @@
 // movie-grid.tsx
-import type { TmdbMovieListItem } from "../../api/movies/models";
+import type { TmdbMovieListItem } from "../../services/movies/models";
 import { MovieCard } from "./movie-card";
 
 interface MovieGridProps {

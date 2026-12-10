@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { checkNicknameDuplicate } from "@/api/members/check-nickname-duplicate";
+import { checkNicknameDuplicate } from "@/services/members/check-nickname-duplicate";
 import { useMeQuery } from "@/hooks/use-me-query";
 import { useUpdateMeMutation } from "@/hooks/use-update-me-mutation";
 

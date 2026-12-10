@@ -3,7 +3,7 @@
 import { Suspense } from "react";
 import Link from "next/link";
 import { useQuery } from "@tanstack/react-query";
-import { getMe } from "@/api/members/me";
+import { getMe } from "@/services/members/me";
 import { useAuthStore } from "@/stores/auth-store";
 import { HeaderNav, HeaderNavLinks } from "./header-nav";
 import "../header.css";

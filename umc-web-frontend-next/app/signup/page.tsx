@@ -2,8 +2,8 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { checkEmailDuplicate } from "@/api/members/check-email-duplicate";
-import { checkNicknameDuplicate } from "@/api/members/check-nickname-duplicate";
+import { checkEmailDuplicate } from "@/services/members/check-email-duplicate";
+import { checkNicknameDuplicate } from "@/services/members/check-nickname-duplicate";
 import { useSignupMutation } from "@/hooks/use-signup-mutation";
 
 const DEFAULT_DUPLICATE_CHECK = {

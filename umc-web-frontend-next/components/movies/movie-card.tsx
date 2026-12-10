@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { TmdbMovieListItem } from "../../api/movies/models";
+import type { TmdbMovieListItem } from "../../services/movies/models";
 import { BookmarkButton } from "../bookmark-button";
 import { getTmdbBackdropUrl } from "../../utils/movies/tmdb-image";
 
